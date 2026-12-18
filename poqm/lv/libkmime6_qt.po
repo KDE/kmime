@@ -5,13 +5,14 @@
 # Viesturs Zarins <viesturs.zarins@mii.lu.lv>, 2007, 2008.
 # Maris Nartiss <maris.kde@gmail.com>, 2008.
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: libkmime\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2023-11-20 01:59+0000\n"
-"PO-Revision-Date: 2024-08-28 10:41+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-16 10:17+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -28,8 +29,8 @@ msgid ""
 "The message sent on ${date} to ${to} with subject \"${subject}\" has been "
 "displayed. This is no guarantee that the message has been read or understood."
 msgstr ""
-"Vēstule, kas nosūtīta ${date} uz ${to} ar tematu „${subject}“, ir parādīta. "
-"Nav garantijas, ka to izlasīja vai saprata."
+"Vēstule, kas nosūtīta ${date} adresātam ${to} ar tematu „${subject}“, ir "
+"parādīta. Nav garantijas, ka to izlasīja vai saprata."
 
 #: mdn.cpp:60
 msgctxt "DispositionModifier|"
@@ -38,8 +39,9 @@ msgid ""
 "deleted unseen. This is no guarantee that the message will not be \"undeleted"
 "\" and nonetheless read later on."
 msgstr ""
-"Vēstule, kas nosūtīta ${date} uz ${to} ar tematu „${subject}“, ir dzēsta bez "
-"apskatīšanas. Nav garantijas, ka to „atjaunos“ un izlasīs vēlāk."
+"Vēstule, kas nosūtīta ${date} adresātam ${to} ar tematu „${subject}“, ir "
+"dzēsta bez apskatīšanas. Nav garantijas, ka to vēlāk „neatjaunos“ un tomēr "
+"neizlasīs."
 
 #: mdn.cpp:68
 msgctxt "DispositionModifier|"
@@ -47,8 +49,8 @@ msgid ""
 "The message sent on ${date} to ${to} with subject \"${subject}\" has been "
 "dispatched. This is no guarantee that the message will not be read later on."
 msgstr ""
-"Vēstule, kas nosūtīta ${date} uz ${to} ar tematu „${subject}“, ir pārsūtīta "
-"tālāk. Nav garantijas, ka to vēlāk neizlasīs."
+"Vēstule, kas nosūtīta ${date} adresātam ${to} ar tematu „${subject}“, ir "
+"pārsūtīta tālāk. Nav garantijas, ka to vēlāk neizlasīs."
 
 #: mdn.cpp:75
 msgctxt "DispositionModifier|"
@@ -56,8 +58,8 @@ msgid ""
 "The message sent on ${date} to ${to} with subject \"${subject}\" has been "
 "processed by some automatic means."
 msgstr ""
-"Vēstule, kas nosūtīta ${date} uz ${to} ar tematu „${subject}“, ir apstrādāta "
-"ar kādu automātisku procesu."
+"Vēstule, kas nosūtīta ${date} adresātam ${to} ar tematu „${subject}“, ir "
+"apstrādāta ar kādu automātisku procesu."
 
 #: mdn.cpp:81
 msgctxt "DispositionModifier|"
@@ -66,8 +68,8 @@ msgid ""
 "acted upon. The sender does not wish to disclose more details to you than "
 "that."
 msgstr ""
-"Ar vēstuli, kas nosūtīts ${date} uz ${to} ar tematu „${subject}“, saņēmējs "
-"ir veicis kādas darbības. Sūtītājs nav vēlējies par to atklāt vairāk."
+"Ar vēstuli, kas nosūtīta ${date} adresātam ${to} ar tematu „${subject}“, "
+"saņēmējs ir veicis kādas darbības. Sūtītājs nevēlas atklāt vairāk."
 
 #: mdn.cpp:88
 msgctxt "DispositionModifier|"
@@ -77,7 +79,7 @@ msgid ""
 "Failure: header field below."
 msgstr ""
 "Neizdevās izveidot „Vēstules saņemšanas paziņojumu“ vēstulei, kas nosūtīta "
-"${date} uz ${to} ar tematu „${subject}“. Iemesls ir aprakstīts "
+"${date} adresātam ${to} ar tematu „${subject}“. Iemesls ir aprakstīts "
 "„Kļūdas:“ („Failure:“) galvenes laukā."
 
 #~ msgctxt "invalid time specified"
